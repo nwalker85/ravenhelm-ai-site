@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Bragi — house CMS</title>
+  <link rel="icon" type="image/png" href="/assets/hrafngrima-interim.png">
+  <!-- Absolute paths on purpose: the CloudFront viewer-request function serves
+       /admin as /admin/index.html without redirecting to /admin/, so relative
+       URLs resolve against the site root and 404 (seen 2026-09-06). -->
+  <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url">
+</head>
+<body>
+  <script src="/admin/sveltia-cms.js"></script>
+</body>
+</html>

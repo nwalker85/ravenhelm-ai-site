@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ravenhelm public evidence record.">
+    <title>Record — Ravenhelm</title>
+    <link rel="icon" href="../assets/hrafngrima-interim.png" type="image/png">
+    <link rel="stylesheet" href="../assets/site.css">
+    <meta property="og:title" content="Record — Ravenhelm">
+    <meta property="og:description" content="Named because the evidence chain exists.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ravenhelm.ai/record/">
+    <meta property="og:site_name" content="Ravenhelm">
+    <meta property="og:image" content="https://ravenhelm.ai/assets/og-ravenhelm.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ravenhelm — Record — Ravenhelm">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://ravenhelm.ai/record/">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Ravenhelm home"><img src="../assets/hrafngrima-interim.png" alt="" width="18" height="18">RAVENHELM</a>
+      <nav aria-label="Primary navigation"><a href="../systems/">Systems</a><a class="is-active" href="./">Proof</a><a href="../signals/">Publications</a><a href="../contact/">Contact</a></nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">RECORD <span>/</span> PUBLIC EVIDENCE</p>
+        <h1>Proof that does not require our cooperation.</h1>
+        <p class="lede">This public commitment anchors a Ravenhelm evidence batch on Base Sepolia. Anyone can inspect the transaction independently.</p>
+      </section>
+      <section class="record-detail" aria-labelledby="record-heading">
+        <div><p class="eyebrow" id="record-heading">EXTERNALLY ANCHORED RECORD</p><p>A cryptographic commitment is useful because it can be checked without asking its author to remember what happened.</p></div>
+        <dl class="record-grid"><div><dt>COMMITMENT ROOT</dt><dd><code>974dacc788a78d9bcd35a1b77df6ee934a0ce08ec140f9bc265515a4deefe40b</code></dd></div><div><dt>NETWORK</dt><dd>Base Sepolia</dd></div><div><dt>BLOCK</dt><dd><a href="https://sepolia.basescan.org/block/44531898">44531898</a></dd></div><div><dt>REGISTRY</dt><dd><code>0x92015045F5A3Da316e1F6E948442495c7D54427d</code></dd></div></dl>
+        <p class="record-action"><a href="https://sepolia.basescan.org/tx/0xd58a09bcf8a6bb3e0934df997eddf7652147e2d0cb0b17ad976a5d3bc14801ef">View Base Sepolia transaction <span aria-hidden="true">→</span></a></p>
+      </section>
+      <section class="demonstrated"><p class="eyebrow">DEMONSTRATED COMPONENTS</p><h2>Components represented in the public batch.</h2><ol><li><span>01</span>Freyr</li><li><span>02</span>Vór</li><li><span>03</span>Forseti</li></ol></section>
+      <section class="record-detail" aria-labelledby="audit-heading">
+        <div><p class="eyebrow" id="audit-heading">AUDIT STORIES</p><p>Dated, receipted accounts of the estate catching itself. A record that only ever shows the wins isn't accountable — it's curated. This is the other kind.</p></div>
+        <div>
+          <p class="eyebrow">2026-07-26 <span>/</span> GATE ZERO</p>
+          <p>Every plan that enters Ravenhelm's build queue passes one gate before anyone touches code: name what already exists that does this, or the thing does not get built. We call it Gate Zero, mostly because someone had to call it something.</p>
+          <p>On 2026-07-26 an architect brought a migration plan to the gate: a rebuilt scheduler, its own autoscaling logic, real design work behind it. The gate asked its one boring question. Does anything already do this.</p>
+          <p>Something did. A cluster already running in the estate carried the exact autoscaling pattern the plan proposed to rebuild — live, load-bearing, unremarked, already working. Not a prototype. Not adjacent. The same pattern, already in production, already earning its keep.</p>
+          <p>The plan didn't survive the question. It was demoted on the spot, from architectural proof to routine onboarding — the shelf where "wire this into what we already run" lives. No committee. No appeal. The gate does not negotiate with the person who built it, including when that person also wrote the gate.</p>
+          <p>We could file this as an incident. We're filing it as the point: a system that can overrule its author when receipts disagree is what accountability means here.</p>
+        </div>
+      </section>
+      <section class="record-detail" aria-labelledby="live-ledger-heading">
+        <div><p class="eyebrow" id="live-ledger-heading">LIVE LEDGER <span>/</span> RESERVED</p><p>Audit stories are dated after the fact. This slot won't be.</p></div>
+        <!--
+          Reserved for the live evidence feed (SP2 / RAV-1084): a component that
+          reads Vor's hash-chained evidence ledger directly and renders entries
+          here as they're appended — the same stream an external auditor would
+          query, not a digest or an editorial summary. Data source: Vor ledger
+          API. Do not populate with static copy; leave reserved until the live
+          component ships.
+        -->
+        <p class="quiet-link">LIVE LEDGER — arriving; this space reads the evidence stream directly.</p>
+      </section>
+    </main>
+    <footer><span>RAVENHELM <i>/</i> PRODUCTION CHANNEL</span><span>REVIEWED 2026-07-26 <i>/</i> V2</span><a href="https://ravenhelm.co">CORPORATE RECORD ↗</a></footer>
+  </body>
+</html>

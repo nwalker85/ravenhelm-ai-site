@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravenhelm — AI With Receipts</title>
+  <meta name="description" content="AI agents are making production decisions with no immutable record. Independent, third-party auditability is coming for AI liability — Ravenhelm built the mechanism.">
+  <link rel="icon" type="image/png" href="assets/hrafngrima-interim.png">
+  <link rel="stylesheet" href="assets/site.css">
+    <meta property="og:title" content="Ravenhelm — AI With Receipts">
+    <meta property="og:description" content="Independent, third-party auditability is coming for AI liability. Ravenhelm built the mechanism.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ravenhelm.ai/">
+    <meta property="og:site_name" content="Ravenhelm">
+    <meta property="og:image" content="https://ravenhelm.ai/assets/og-ravenhelm.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ravenhelm — AI With Receipts">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://ravenhelm.ai/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ravenhelm","url":"https://ravenhelm.ai","logo":"https://ravenhelm.ai/assets/hrafngrima-interim.png","sameAs":["https://nwalker.cc","https://ravenhelm.co"]}</script>
+  </head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Ravenhelm home" aria-current="page"><img src="assets/hrafngrima-interim.png" alt="" aria-hidden="true">RAVENHELM</a>
+    <nav aria-label="Primary"><a href="/systems/">Systems</a><a href="/record/">Proof</a><a href="/signals/">Publications</a><a href="/contact/">Contact</a></nav>
+  </header>
+  <main>
+    <!-- 01 HOOK + STAKES — company voice, liability-framed. Copy from Nate's 2026-02 "Accountable AI" doc, §1. Not the manifesto's "algorithm decided" line — reserved for hrafngrima.com. -->
+    <section class="hero home-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">RAVENHELM <span>/</span> PRODUCTION CHANNEL</p>
+        <h1>AI With Receipts.</h1>
+        <p class="lede">AI agents are making more decisions in production systems — changing configs, touching customer data, drafting contracts, triggering workflows. Today those actions look like a black box: we can't reliably answer who approved it, or why.</p>
+        <p class="lede">Auditors and regulators are rightly skeptical. Independent, third-party auditability is coming for AI liability — Ravenhelm built the mechanism.</p>
+        <div class="hero-actions">
+          <a class="action" href="/contact/">BEGIN DISCOVERY <b>→</b></a>
+          <a class="quiet-link" href="/record/">VIEW THE PROOF</a>
+        </div>
+      </div>
+      <figure class="evidence-map" aria-labelledby="map-title">
+        <figcaption id="map-title">EVIDENCE STRUCTURE</figcaption>
+        <svg class="signal-field" viewBox="0 0 480 288" role="img" aria-label="Evidence structure: a ledger collects into a batch root, commits across the boundary of Ravenhelm control, and terminates at an independent check">
+          <line class="structure" x1="258" y1="18" x2="258" y2="270"/>
+          <text x="250" y="28" text-anchor="end">RAVENHELM</text>
+          <text class="ink" x="266" y="28">PUBLIC</text>
+          <text x="26" y="72">LEDGER</text>
+          <g class="structure">
+            <line x1="40" y1="96.5" x2="166" y2="96.5"/><line x1="40" y1="124.5" x2="166" y2="124.5"/><line x1="40" y1="152.5" x2="166" y2="152.5"/><line x1="40" y1="180.5" x2="166" y2="180.5"/><line x1="40" y1="208.5" x2="166" y2="208.5"/><line x1="40" y1="236.5" x2="166" y2="236.5"/>
+            <line x1="166.5" y1="96" x2="166.5" y2="237"/>
+          </g>
+          <g class="tick">
+            <rect x="26" y="94" width="5" height="5"/><rect x="26" y="122" width="5" height="5"/><rect x="26" y="150" width="5" height="5"/><rect x="26" y="178" width="5" height="5"/><rect x="26" y="206" width="5" height="5"/><rect x="26" y="234" width="5" height="5"/>
+          </g>
+          <path class="structure" d="M166 166.5 H320 V258"/>
+          <path class="signal" d="M166 166.5 H320 V258"/>
+          <rect class="node" x="204.5" y="160.5" width="11" height="11"/>
+          <rect class="node" x="314.5" y="160.5" width="11" height="11"/>
+          <text x="210" y="146" text-anchor="middle">BATCH ROOT</text>
+          <text x="320" y="146" text-anchor="middle">COMMITMENT</text>
+          <rect class="witness" x="316" y="258" width="9" height="9"/>
+          <text class="ink" x="334" y="267">INDEPENDENT CHECK</text>
+        </svg>
+      </figure>
+    </section>
+
+    <!-- 02 THE MECHANISM — the Trifecta, stated once. Full architecture (Runestack/Heimdall/the law) lives on /systems/. -->
+    <section class="home-index" aria-labelledby="mechanism-heading">
+      <p class="eyebrow">THE MECHANISM <span>/</span> PERMISSION · ACCOUNTABILITY · CONSEQUENCE</p>
+      <h2 id="mechanism-heading">Nobody sells the arrows. We do.</h2>
+      <p class="band-copy">Permission asks who can act. Accountability asks who did act, and whether they can prove it. Consequence asks what happened as a result. Every competitor sells one of these in isolation — RBAC, or audit logs, or monitoring. The arrows between them, attested end to end, are the moat. <a href="/systems/">Full architecture <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <!-- 03 THE PROOF — two doors, not two sections. Full detail lives on /record/ and /systems/. -->
+    <section class="home-index" aria-labelledby="proof-heading">
+      <p class="eyebrow" id="proof-heading">THE PROOF <span>/</span> CHECK IT YOURSELF</p>
+      <h2>Not our word for it.</h2>
+      <div class="contact-lanes proof-lanes">
+        <article>
+          <p>REAL TODAY</p>
+          <h3>The anchored record</h3>
+          <p>A Base Sepolia testnet commitment anyone can inspect without Ravenhelm's cooperation. <a href="/record/">View the record <span aria-hidden="true">→</span></a></p>
+        </article>
+        <article>
+          <p>IT ACTUALLY RUNS</p>
+          <h3>The grammar</h3>
+          <p>The CMDB and the workflow engine, collapsed into one graph, already shipping — soundness-gated, not a slide. <a href="/systems/">See the architecture <span aria-hidden="true">→</span></a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 THE ASK — moved up; right after proof, not buried after editorial content. -->
+    <section class="home-index" aria-label="Begin discovery">
+      <p class="eyebrow">BEGIN <span>/</span> DISCOVERY</p>
+      <h2>We don't demo before discovery. That's the point.</h2>
+      <p class="contact-action"><a href="/contact/">Begin discovery <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <section class="home-index" aria-labelledby="signals-heading">
+      <p class="eyebrow">PUBLICATIONS <span>/</span> FIELD NOTES</p>
+      <h2 id="signals-heading">What we are paying attention to.</h2>
+      <div class="signal-list home-signals">
+        <article><p>CAMPAIGN</p><h3><a href="/signals/the-beep/">The Beep</a></h3><p>A beep from an AI subagent becomes a forensic CLI and a claim about delegation without contract.</p></article>
+        <article><p>FIELD NOTE</p><h3><a href="/signals/the-row/">The row</a></h3><p>Six years at the presales-to-delivery boundary, one spreadsheet row, and the sixty-year-old mathematics it was hiding.</p></article>
+        <article><p>FIELD NOTE</p><h3><a href="/signals/nothing-scripts-the-eyebrows/">Nothing scripts the eyebrows</a></h3><p>A face that infers emphasis from the loudness of its own voice, fifty times a second. No animation track, no keyframe, no list of words.</p></article>
+        <article><p>INDEX</p><h3><a href="/signals/">All publications <span aria-hidden="true">→</span></a></h3><p>Campaigns, field notes, and published research.</p></article>
+      </div>
+    </section>
+
+    <section class="throughline home-throughline" aria-labelledby="throughline-heading">
+      <p class="eyebrow">THROUGHLINE</p>
+      <h2 id="throughline-heading">Novelty is common.<br><span>Continuity requires engineering.</span></h2>
+    </section>
+  </main>
+  <footer><span>RAVENHELM <i>/</i> PRODUCTION CHANNEL</span><span>REVIEWED 2026-09-22</span><a href="https://nwalker.cc">NATHAN WALKER ↗</a><a href="https://ravenhelm.co">CORPORATE RECORD ↗</a></footer>
+</body>
+</html>

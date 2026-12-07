@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Begin discovery with Ravenhelm — three questions, on the record.">
+    <title>Contact — Ravenhelm</title>
+    <link rel="icon" href="../assets/hrafngrima-interim.png" type="image/png">
+    <link rel="stylesheet" href="../assets/site.css">
+    <!--
+      INTAKE_ENDPOINT: live n8n webhook, workflow "ravenhelm-ai-discovery-intake"
+      (n8n.ravenhelm.dev, workflow id a1o6SVBFMSzwc95N). CORS allows only
+      https://ravenhelm.ai (see docs/intake-backend.md). Webhook → validate →
+      HubSpot contact upsert + note (source_property=ravenhelm.ai,
+      lane=consulting). Incomplete payloads are rejected (400). Mailto
+      fallback runs only after a valid attempt fails (network / non-2xx).
+    -->
+    <style>
+      /* Discovery intake — single column. Do not reuse .contact-lanes (3-up card grid). */
+      .discovery-intake{padding:0 32px 108px;max-width:720px}
+      .discovery-intake .intake{display:grid;gap:32px;margin:0}
+      .intake-field{display:grid;gap:10px}
+      .intake-field label{color:var(--muted);font:11px/1.4 Plex,monospace;letter-spacing:.13em}
+      .intake-field textarea,
+      .intake-field input{
+        width:100%;
+        background:var(--surface);
+        border:1px solid var(--hair);
+        color:var(--ink);
+        font:16px/1.5 GeneralSans,Arial,sans-serif;
+        padding:14px 16px;
+      }
+      .intake-field textarea{min-height:140px;resize:vertical}
+      .intake-field input:focus,
+      .intake-field textarea:focus{outline:none;border-color:var(--blue)}
+      .intake-actions{display:flex;flex-wrap:wrap;align-items:center;gap:28px 40px;margin-top:8px}
+      .intake-submit{
+        background:none;border:none;cursor:pointer;color:inherit;
+        font:11px/1.3 Plex,monospace;letter-spacing:.13em;
+        border-bottom:1px solid var(--hair);padding:0 0 6px;
+      }
+      .intake-submit:hover{color:var(--blue);border-color:var(--blue)}
+      .intake-submit:disabled{opacity:.5;cursor:default}
+      .discovery-intake .contact-action{
+        margin-top:0;border:0;padding:0;
+        color:var(--muted);font:11px/1.4 Plex,monospace;letter-spacing:.1em;
+      }
+      .discovery-intake .contact-action a{border-bottom:1px solid var(--hair);padding-bottom:6px}
+      @media(max-width:760px){
+        .discovery-intake{padding:0 20px 72px}
+        .intake-actions{flex-direction:column;align-items:flex-start;gap:22px}
+      }
+    </style>
+
+    <meta property="og:title" content="Contact — Ravenhelm">
+    <meta property="og:description" content="We don't demo before discovery — that's the point.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ravenhelm.ai/contact/">
+    <meta property="og:site_name" content="Ravenhelm">
+    <meta property="og:image" content="https://ravenhelm.ai/assets/og-ravenhelm.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ravenhelm — Contact — Ravenhelm">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://ravenhelm.ai/contact/">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Ravenhelm home"><img src="../assets/hrafngrima-interim.png" alt="" width="18" height="18">RAVENHELM</a>
+      <nav aria-label="Primary navigation"><a href="../systems/">Systems</a><a href="../record/">Proof</a><a href="../signals/">Publications</a><a class="is-active" href="./">Contact</a></nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">CONTACT</p>
+        <h1>Start a conversation on the record.</h1>
+        <p class="lede">We don't demo before discovery — that's the point. We start with three questions: the pain, your environment, your finish line. The first meeting we take opens with one more: did we get this right?</p>
+      </section>
+      <section class="discovery-intake" aria-label="Begin discovery">
+        <form class="intake" action="mailto:inquiries@ravenhelm.co" method="post" enctype="text/plain" aria-label="Begin discovery intake">
+          <div class="intake-field">
+            <label for="pain">The pain, in your words</label>
+            <textarea id="pain" name="pain" required></textarea>
+          </div>
+          <div class="intake-field">
+            <label for="environment">Your environment</label>
+            <input id="environment" name="environment" type="text" required>
+          </div>
+          <div class="intake-field">
+            <label for="finish_line">Your finish line</label>
+            <input id="finish_line" name="finish_line" type="text" required>
+          </div>
+          <div class="intake-field">
+            <label for="reply_email">Your email, for the reply</label>
+            <input id="reply_email" name="reply_email" type="email" required>
+          </div>
+          <div class="intake-actions">
+            <button class="intake-submit" type="submit">Begin discovery <span aria-hidden="true">→</span></button>
+            <p class="contact-action">Prefer to write directly? <a href="mailto:inquiries@ravenhelm.co">inquiries@ravenhelm.co <span aria-hidden="true">→</span></a></p>
+          </div>
+        </form>
+      </section>
+      <!-- THE DOORS (RAV-1690) — identical copy on every property; the host door is rendered but not linked. -->
+      <section class="doors" aria-labelledby="doors-heading">
+        <p class="eyebrow" id="doors-heading">THE DOORS <span>/</span> WRONG ONE?</p>
+        <ul>
+          <li class="here"><span>NEED HELP NOW</span><p>Consulting and contract work, on the record. You are here.</p></li>
+          <li><span>THE PRODUCT</span><p>Runestack. <a href="https://runestack.ai/#early-access">Request early access <span aria-hidden="true">→</span></a></p></li>
+          <li><span>THE PERSON</span><p>Nathan Walker. The professional door. <a href="https://nwalker.cc/">nwalker.cc <span aria-hidden="true">→</span></a></p></li>
+          <li><span>THE COMPANY RECORD</span><p>Ravenhelm, LLC. Structure, portfolio, filings. <a href="https://ravenhelm.co/">ravenhelm.co <span aria-hidden="true">→</span></a></p></li>
+        </ul>
+      </section>
+    </main>
+    <footer><span>RAVENHELM <i>/</i> PRODUCTION CHANNEL</span><span>REVIEWED 2026-07-26 <i>/</i> V2</span><a href="https://ravenhelm.co">CORPORATE RECORD ↗</a></footer>
+    <script>
+      (function () {
+        var INTAKE_ENDPOINT = "https://n8n.ravenhelm.dev/webhook/ravenhelm-ai-discovery-intake";
+        var MAILTO_FALLBACK = "mailto:inquiries@ravenhelm.co";
+        var form = document.querySelector(".intake");
+        if (!form) return;
+
+        function mailtoFallback(fields) {
+          var body = [
+            "The pain, in your words: " + fields.pain,
+            "Your environment: " + fields.environment,
+            "Your finish line: " + fields.finish_line,
+            "Reply to: " + fields.reply_email
+          ].join("\n\n");
+          return MAILTO_FALLBACK + "?subject=" + encodeURIComponent("Discovery intake") +
+            "&body=" + encodeURIComponent(body);
+        }
+
+        form.addEventListener("submit", function (evt) {
+          evt.preventDefault();
+          if (!form.reportValidity()) return;
+
+          var submit = form.querySelector(".intake-submit");
+          var fields = {
+            pain: (form.pain.value || "").trim(),
+            environment: (form.environment.value || "").trim(),
+            finish_line: (form.finish_line.value || "").trim(),
+            reply_email: (form.reply_email.value || "").trim(),
+            source_property: "ravenhelm.ai",
+            lane: "consulting"
+          };
+
+          form.pain.value = fields.pain;
+          form.environment.value = fields.environment;
+          form.finish_line.value = fields.finish_line;
+          form.reply_email.value = fields.reply_email;
+
+          if (!fields.pain || !fields.environment || !fields.finish_line || !fields.reply_email) {
+            form.reportValidity();
+            return;
+          }
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.reply_email)) {
+            form.reply_email.setCustomValidity("Enter a valid email address.");
+            form.reply_email.reportValidity();
+            form.reply_email.setCustomValidity("");
+            return;
+          }
+
+          if (submit) { submit.disabled = true; submit.textContent = "Sending…"; }
+
+          fetch(INTAKE_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(fields)
+          }).then(function (res) {
+            if (!res.ok) throw new Error("intake endpoint returned " + res.status);
+            var confirmation = document.createElement("p");
+            confirmation.className = "lede";
+            confirmation.textContent = "On the record. We'll come back with: did we get this right?";
+            form.replaceWith(confirmation);
+          }).catch(function () {
+            if (submit) { submit.disabled = false; submit.textContent = "Begin discovery →"; }
+            window.location.href = mailtoFallback(fields);
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
